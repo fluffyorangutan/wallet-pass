@@ -1,0 +1,17 @@
+.venv/
+certs/
+out/
+__pycache__/
+*.pyc
+.DS_Store
+*.pkpass
+issued.json
+services.json
+
+# boarding passes and outputs dropped in the repo folder
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.ics
+.env
